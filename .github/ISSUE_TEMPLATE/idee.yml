@@ -1,0 +1,14 @@
+name: Idee / Feature request
+description: O funcție nouă sau o îmbunătățire
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Ce problemă rezolvă / What problem does it solve
+    validations:
+      required: true
+  - type: textarea
+    id: propunere
+    attributes:
+      label: Propunere / Proposal

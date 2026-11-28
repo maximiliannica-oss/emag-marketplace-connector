@@ -1,0 +1,13 @@
+{
+  "name": "rezi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Aplicație de grile pentru Rezidențiat (Medicină): PWA statică, offline, punctaj oficial, repetare spațiată.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node tools/server.js",
+    "test": "node --test",
+    "valideaza": "node tools/valideaza.js --strict"
+  },
+  "engines": { "node": ">=20" }
+}
