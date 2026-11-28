@@ -2,6 +2,8 @@
 
 **[Română](#română) · [English](#english)**
 
+**Demo live / Live demo: https://maximiliannica-oss.github.io/rezi-grile/**
+
 ![Întrebare cu explicații după răspuns](docs/img/explicatie.png)
 
 ## Română
