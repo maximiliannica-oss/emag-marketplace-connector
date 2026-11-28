@@ -1,0 +1,21 @@
+name: Problemă / Bug
+description: Ceva nu merge cum ar trebui
+labels: [bug]
+body:
+  - type: textarea
+    id: ce
+    attributes:
+      label: Ce s-a întâmplat / What happened
+      description: Pașii de reproducere și ce te așteptai să vezi.
+    validations:
+      required: true
+  - type: input
+    id: unde
+    attributes:
+      label: Dispozitiv și browser / Device and browser
+      placeholder: de ex. Android 14, Chrome 131, aplicație instalată
+  - type: input
+    id: intrebare
+    attributes:
+      label: ID-ul întrebării (dacă e cazul) / Question ID
+      placeholder: ex-kumar-31-001

@@ -1,0 +1,1194 @@
+[
+  {
+    "id": "ex-kumar-30-3-001",
+    "capitol": "kumar-30",
+    "sub": "kumar-30-3",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele clase de medicamente reduc mortalitatea la pacienții cu insuficiență cardiacă cu fracție de ejecție redusă?",
+    "variante": [
+      {
+        "text": "Inhibitorii enzimei de conversie a angiotensinei (IECA)",
+        "corect": true,
+        "explicatie": "IECA (de ex. ramipril, enalapril) blochează formarea angiotensinei II. Rezultatul: vasodilatație (scade postsarcina), mai puțin aldosteron (mai puțină retenție de sare și apă) și mai puțină remodelare ventriculară. Reduc mortalitatea și spitalizările. Efecte adverse de știut: tuse seacă (prin acumulare de bradikinină), hiperpotasemie, hipotensiune, creșterea creatininei, angioedem."
+      },
+      {
+        "text": "Beta-blocantele (de ex. bisoprolol, carvedilol)",
+        "corect": true,
+        "explicatie": "Blochează efectele activării simpatice cronice asupra inimii: scad frecvența cardiacă, consumul de oxigen al miocardului și riscul de aritmii ventriculare și moarte subită. Se încep în doză mică, la pacient stabil (fără congestie importantă), și se cresc treptat – la început pot agrava temporar simptomele."
+      },
+      {
+        "text": "Antagoniștii receptorilor mineralocorticoizi (spironolactonă, eplerenonă)",
+        "corect": true,
+        "explicatie": "Blochează aldosteronul, care produce retenție de sodiu și fibroză miocardică. Reduc mortalitatea când sunt adăugați la IECA și beta-blocant. Riscul principal este hiperpotasemia, mai ales împreună cu IECA și la funcție renală scăzută. Spironolactona poate produce ginecomastie; eplerenona nu."
+      },
+      {
+        "text": "Diureticele de ansă (furosemid)",
+        "corect": false,
+        "explicatie": "Elimină excesul de lichid și ameliorează rapid dispneea și edemele, deci sunt esențiale pentru simptome. Nu există însă dovezi că prelungesc viața – nu acționează asupra mecanismelor care duc la progresia bolii."
+      },
+      {
+        "text": "Digoxinul",
+        "corect": false,
+        "explicatie": "Crește ușor contractilitatea și rărește frecvența ventriculară în fibrilația atrială. În studii a redus spitalizările pentru insuficiență cardiacă, dar nu a modificat mortalitatea. Are fereastră terapeutică îngustă, iar toxicitatea este favorizată de hipopotasemie și insuficiență renală."
+      }
+    ],
+    "explicatie": "Întrebarea verifică o distincție clasică: medicamente care prelungesc viața față de medicamente care doar ameliorează simptomele.\n\nÎn insuficiența cardiacă cu fracție de ejecție redusă (sub 40%), prognosticul este îmbunătățit de medicamentele care blochează sistemele neurohormonale activate cronic: IECA (sau, în locul lor, ARNI – sacubitril/valsartan, ori sartani dacă IECA nu sunt tolerați), beta-blocantele, antagoniștii receptorilor mineralocorticoizi și inhibitorii SGLT2 (dapagliflozin, empagliflozin).\n\nDiureticele și digoxinul rămân utile, dar numai pentru controlul simptomelor. De aceea A, B și C sunt corecte, iar D și E sunt greșite.",
+    "context": "Când debitul cardiac scade, organismul reacționează ca la o pierdere de volum: activează sistemul renină–angiotensină–aldosteron și sistemul nervos simpatic.\n\nPe termen scurt, aceste mecanisme ajută: cresc frecvența cardiacă, contractilitatea, tonusul vascular și volumul circulant. Pe termen lung însă devin dăunătoare: cresc presarcina și postsarcina unei inimi deja slăbite, produc retenție de sare și apă (congestie), iar angiotensina II, aldosteronul și catecolaminele determină hipertrofie, fibroză și dilatarea ventriculului – proces numit remodelare ventriculară.\n\nAșa se explică de ce blocarea acestor sisteme scade mortalitatea, în timp ce simpla eliminare a lichidului (diuretice) nu o face.",
+    "retine": [
+      "Scad mortalitatea: IECA/ARNI, beta-blocante, antagoniști de receptori mineralocorticoizi, inhibitori SGLT2.",
+      "Doar simptome: diuretice de ansă, digoxin.",
+      "IECA + spironolactonă: urmărește potasiul și creatinina.",
+      "Beta-blocantul se începe la pacient stabil, în doză mică."
+    ],
+    "glosar": [
+      {
+        "ro": "insuficiență cardiacă",
+        "en": "heart failure",
+        "def": "The heart cannot pump enough blood for the body's needs, or does so only at raised filling pressures."
+      },
+      {
+        "ro": "fracție de ejecție",
+        "en": "ejection fraction",
+        "def": "Percentage of the left ventricle's end-diastolic volume ejected with each beat. 'Redusă' = reduced, below 40%."
+      },
+      {
+        "ro": "presarcină",
+        "en": "preload",
+        "def": "The stretch of the ventricle at the end of filling; depends on venous return and circulating volume."
+      },
+      {
+        "ro": "postsarcină",
+        "en": "afterload",
+        "def": "The resistance the ventricle has to pump against; mainly arterial pressure and vascular tone."
+      },
+      {
+        "ro": "remodelare ventriculară",
+        "en": "ventricular remodelling",
+        "def": "Progressive change in the size, shape and structure of the ventricle (dilatation, hypertrophy, fibrosis) that worsens function."
+      },
+      {
+        "ro": "diuretice de ansă",
+        "en": "loop diuretics",
+        "def": "Diuretics acting on the loop of Henle (ansa Henle), e.g. furosemide."
+      },
+      {
+        "ro": "retenție de sare și apă",
+        "en": "salt and water retention",
+        "def": "The kidney holds on to sodium and water, expanding volume and causing oedema."
+      },
+      {
+        "ro": "hiperpotasemie",
+        "en": "hyperkalaemia",
+        "def": "High serum potassium. Romanian uses 'potasiu' for potassium, so 'potasemie' = serum potassium."
+      },
+      {
+        "ro": "tuse seacă",
+        "en": "dry cough",
+        "def": "'Tuse' = cough, 'seacă' = dry (non-productive)."
+      },
+      {
+        "ro": "dispnee",
+        "en": "dyspnoea / shortness of breath",
+        "def": "Difficult or laboured breathing."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "1069–1079"
+    }
+  },
+  {
+    "id": "ex-kumar-23-001",
+    "capitol": "kumar-23",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "Un pacient de 22 de ani cu diabet zaharat tip 1 se prezintă cu vărsături, respirație Kussmaul, glicemie 480 mg/dl, pH 7,10 și cetonemie crescută. Care este prima măsură terapeutică?",
+    "variante": [
+      {
+        "text": "Administrarea intravenoasă de ser fiziologic 0,9%",
+        "corect": true,
+        "explicatie": "Refacerea volemică este prima măsură. Pacientul a pierdut mulți litri de lichid prin diureză osmotică și vărsături. Hidratarea reface perfuzia organelor, scade glicemia chiar înainte de insulină (prin diluție și prin reluarea eliminării renale de glucoză) și scade hormonii de contrareglare."
+      },
+      {
+        "text": "Bicarbonat de sodiu intravenos",
+        "corect": false,
+        "explicatie": "Nu se administrează de rutină. Acidoza se corectează de la sine când insulina oprește producția de corpi cetonici. Bicarbonatul poate agrava hipopotasemia și a fost asociat cu edem cerebral; se ia în discuție doar în acidoză extremă, la decizia unui medic cu experiență."
+      },
+      {
+        "text": "Insulină subcutanată în doză mare",
+        "corect": false,
+        "explicatie": "Insulina este obligatorie, dar se dă intravenos, în perfuzie continuă cu ritm fix (aproximativ 0,1 unități/kg/oră), după ce a început hidratarea. La un pacient deshidratat, absorbția subcutanată este imprevizibilă."
+      },
+      {
+        "text": "Clorură de potasiu în bolus intravenos",
+        "corect": false,
+        "explicatie": "Potasiul în bolus intravenos poate produce stop cardiac. Potasiul se adaugă în lichidele de perfuzie, în funcție de potasemie, care se măsoară repetat."
+      },
+      {
+        "text": "Glucoză 10% intravenos",
+        "corect": false,
+        "explicatie": "La început pacientul este hiperglicemic. Glucoza se adaugă mai târziu, când glicemia scade sub aproximativ 250 mg/dl (14 mmol/l), ca să se poată continua insulina până dispar cetonele, fără hipoglicemie."
+      }
+    ],
+    "explicatie": "Tabloul este de cetoacidoză diabetică: hiperglicemie, acidoză metabolică (pH 7,10) și cetonemie, la un pacient cu diabet tip 1. Respirația Kussmaul este încercarea plămânilor de a compensa acidoza prin eliminare de CO₂.\n\nOrdinea tratamentului este importantă și se întreabă des: întâi lichide intravenos (ser fiziologic 0,9%), apoi insulină intravenos în perfuzie continuă, cu înlocuirea potasiului în funcție de valori. Dacă potasemia este scăzută la prezentare, se corectează potasiul înainte de a porni insulina, pentru că insulina îl scade și mai mult.\n\nÎn paralel se caută factorul declanșator: infecție, omiterea dozelor de insulină, diabet nou descoperit, infarct miocardic.",
+    "context": "Fără insulină, celulele nu pot folosi glucoza, deși aceasta este în exces în sânge. Organismul trece pe arderea grăsimilor: lipoliza eliberează acizi grași, pe care ficatul îi transformă în corpi cetonici (acetoacetat, beta-hidroxibutirat). Aceștia sunt acizi și produc acidoză metabolică cu gaură anionică crescută.\n\nGlicemia mare depășește pragul renal, apare glucoză în urină, care trage apa după ea – diureză osmotică. Se pierd apă, sodiu și potasiu.\n\nCapcana potasiului: la prezentare potasemia este adesea normală sau crescută, pentru că acidoza și lipsa insulinei scot potasiul din celule. Totuși, potasiul total din organism este scăzut. Când începe tratamentul, insulina împinge potasiul înapoi în celule și potasemia poate scădea periculos, cu risc de aritmii.",
+    "retine": [
+      "Ordinea: lichide → insulină i.v. în perfuzie continuă → potasiu după valori.",
+      "Potasiul nu se dă niciodată în bolus.",
+      "Glucoza se adaugă când glicemia scade, insulina continuă până dispar cetonele.",
+      "Bicarbonatul nu se dă de rutină.",
+      "Complicație de temut la tineri: edemul cerebral."
+    ],
+    "glosar": [
+      {
+        "ro": "cetoacidoză diabetică",
+        "en": "diabetic ketoacidosis (DKA)",
+        "def": "Hyperglycaemia + ketonaemia + metabolic acidosis due to insulin deficiency."
+      },
+      {
+        "ro": "ser fiziologic",
+        "en": "normal saline",
+        "def": "0.9% sodium chloride solution. 'Ser' in Romanian hospital language means an IV fluid, not serum."
+      },
+      {
+        "ro": "refacere volemică",
+        "en": "fluid resuscitation / volume replacement",
+        "def": "'Volemie' = circulating blood volume; 'hipovolemie' = low volume."
+      },
+      {
+        "ro": "respirație Kussmaul",
+        "en": "Kussmaul breathing",
+        "def": "Deep, laboured breathing that blows off CO₂ to compensate for metabolic acidosis."
+      },
+      {
+        "ro": "gaură anionică",
+        "en": "anion gap",
+        "def": "Na⁺ − (Cl⁻ + HCO₃⁻). Raised when unmeasured acids such as ketones or lactate accumulate."
+      },
+      {
+        "ro": "corpi cetonici",
+        "en": "ketone bodies",
+        "def": "Acetoacetate, beta-hydroxybutyrate and acetone, produced by the liver from fatty acids."
+      },
+      {
+        "ro": "potasemie",
+        "en": "serum potassium",
+        "def": "'Hipopotasemie' = hypokalaemia, 'hiperpotasemie' = hyperkalaemia."
+      },
+      {
+        "ro": "hormoni de contrareglare",
+        "en": "counter-regulatory hormones",
+        "def": "Glucagon, cortisol, catecholamines and growth hormone: they raise blood glucose and oppose insulin."
+      },
+      {
+        "ro": "vărsături",
+        "en": "vomiting",
+        "def": "'Greață' = nausea, 'vărsături' = vomiting."
+      },
+      {
+        "ro": "perfuzie",
+        "en": "infusion (also: perfusion)",
+        "def": "In Romanian the same word means an IV infusion ('perfuzie continuă') and tissue perfusion ('perfuzia organelor')."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "699–736"
+    }
+  },
+  {
+    "id": "ex-kumar-28-1-001",
+    "capitol": "kumar-28",
+    "sub": "kumar-28-1",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele sunt semne ale unei exacerbări de astm amenințătoare de viață?",
+    "variante": [
+      {
+        "text": "Torace silențios la auscultație",
+        "corect": true,
+        "explicatie": "Wheezing-ul se aude doar dacă aerul circulă prin bronhiile îngustate. Când obstrucția este atât de severă încât aproape nu mai trece aer, toracele devine „liniștit”. Dispariția wheezing-ului la un pacient care arată rău este deci un semn de agravare, nu de ameliorare."
+      },
+      {
+        "text": "PEF sub 33% din valoarea prezisă sau cea mai bună valoare personală",
+        "corect": true,
+        "explicatie": "PEF măsoară cât de repede poate pacientul să expire aerul și reflectă gradul obstrucției. Pragurile: 50–75% = exacerbare moderată, 33–50% = severă, sub 33% = amenințătoare de viață."
+      },
+      {
+        "text": "Saturație în oxigen sub 92%",
+        "corect": true,
+        "explicatie": "Arată că ventilația nu mai asigură oxigenarea. La SpO₂ sub 92% se face gazometrie arterială, ca să se vadă PaO₂ și mai ales PaCO₂."
+      },
+      {
+        "text": "Frecvență respiratorie de 22/minut",
+        "corect": false,
+        "explicatie": "Criteriul pentru exacerbare severă este o frecvență respiratorie de cel puțin 25/minut. 22/minut înseamnă doar tahipnee ușoară și nu încadrează criza ca amenințătoare de viață."
+      },
+      {
+        "text": "Pacientul poate rosti propoziții complete",
+        "corect": false,
+        "explicatie": "Este un semn liniștitor. Semnul de severitate este opusul: pacientul nu poate termina o propoziție într-o singură respirație."
+      }
+    ],
+    "explicatie": "Exacerbarea de astm se încadrează pe trepte de gravitate, iar întrebările cer de obicei să deosebești forma severă de cea amenințătoare de viață.\n\nExacerbare severă: PEF 33–50%, frecvență respiratorie ≥ 25/minut, frecvență cardiacă ≥ 110/minut, imposibilitatea de a termina o propoziție într-o respirație.\n\nAmenințătoare de viață: PEF < 33%, SpO₂ < 92%, PaO₂ < 8 kPa (60 mmHg), PaCO₂ normală, torace silențios, cianoză, efort respirator slab, bradicardie sau aritmii, hipotensiune, epuizare, confuzie sau comă.\n\nO PaCO₂ crescută înseamnă astm aproape fatal și, de regulă, necesită ventilație mecanică.\n\nTratamentul crizei: oxigen, salbutamol nebulizat repetat, bromură de ipratropiu, corticosteroid sistemic (prednisolon oral sau hidrocortizon i.v.), iar în formele severe sulfat de magneziu intravenos.",
+    "context": "De ce este periculoasă o PaCO₂ „normală”? În criza de astm pacientul respiră repede și elimină mult CO₂, deci PaCO₂ ar trebui să fie scăzută. Dacă valoarea este normală, înseamnă că ventilația a început deja să scadă, pentru că mușchii respiratori obosesc. Următorul pas este creșterea PaCO₂ și insuficiența respiratorie.\n\nAceeași logică explică și celelalte semne: toracele silențios, bradicardia, hipotensiunea și confuzia arată că pacientul nu mai compensează. Tahicardia și tahipneea sunt răspunsul normal la stres; dispariția lor la un pacient care se agravează este semn de epuizare.",
+    "retine": [
+      "PEF: 50–75% moderată, 33–50% severă, < 33% amenințătoare de viață.",
+      "Torace silențios = semn rău, nu bun.",
+      "PaCO₂ normală în criză = pacientul obosește.",
+      "Regula 33–92: PEF < 33%, SpO₂ < 92%."
+    ],
+    "glosar": [
+      {
+        "ro": "exacerbare",
+        "en": "exacerbation / acute attack",
+        "def": "An acute worsening of a chronic disease. 'Criză de astm' = asthma attack."
+      },
+      {
+        "ro": "torace silențios",
+        "en": "silent chest",
+        "def": "No breath sounds or wheeze on auscultation because almost no air is moving."
+      },
+      {
+        "ro": "debit expirator de vârf (PEF)",
+        "en": "peak expiratory flow",
+        "def": "The fastest flow the patient can blow out; measured with a peak-flow meter and compared with predicted or personal best."
+      },
+      {
+        "ro": "valoarea prezisă",
+        "en": "predicted value",
+        "def": "The value expected for the patient's age, sex and height."
+      },
+      {
+        "ro": "gazometrie arterială",
+        "en": "arterial blood gas (ABG)",
+        "def": "Measurement of pH, PaO₂, PaCO₂ and bicarbonate in arterial blood."
+      },
+      {
+        "ro": "frecvență respiratorie",
+        "en": "respiratory rate",
+        "def": "'Frecvență cardiacă' = heart rate. 'Tahipnee' = fast breathing."
+      },
+      {
+        "ro": "epuizare",
+        "en": "exhaustion",
+        "def": "The patient is tiring and can no longer sustain the work of breathing."
+      },
+      {
+        "ro": "a rosti propoziții",
+        "en": "to speak sentences",
+        "def": "'A rosti' = to utter; 'propoziție' = sentence."
+      },
+      {
+        "ro": "respirație șuierătoare",
+        "en": "wheeze",
+        "def": "Romanian clinicians often just say 'wheezing'."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "949–955"
+    }
+  },
+  {
+    "id": "ex-kumar-26-2-001",
+    "capitol": "kumar-26",
+    "sub": "kumar-26-2",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "În accidentul vascular cerebral ischemic acut, tromboliza intravenoasă cu alteplază se poate administra în mod standard în primele:",
+    "variante": [
+      {
+        "text": "1 oră de la debutul simptomelor",
+        "corect": false,
+        "explicatie": "Cu cât mai devreme, cu atât mai bine, dar fereastra nu se închide la o oră. Un pacient ajuns la 2 sau 3 ore de la debut este încă eligibil."
+      },
+      {
+        "text": "4,5 ore de la debutul simptomelor",
+        "corect": true,
+        "explicatie": "Aceasta este fereastra standard. Peste 4,5 ore, riscul de hemoragie intracerebrală depășește în general beneficiul. Momentul debutului trebuie cunoscut cu precizie; dacă pacientul s-a trezit cu deficitul, se ia în calcul ultimul moment în care a fost văzut normal."
+      },
+      {
+        "text": "8 ore de la debutul simptomelor",
+        "corect": false,
+        "explicatie": "Depășește fereastra standard pentru tromboliza intravenoasă."
+      },
+      {
+        "text": "12 ore de la debutul simptomelor",
+        "corect": false,
+        "explicatie": "Depășește fereastra standard pentru tromboliza intravenoasă."
+      },
+      {
+        "text": "24 de ore de la debutul simptomelor",
+        "corect": false,
+        "explicatie": "Varianta-capcană: 24 de ore se referă la trombectomia mecanică, posibilă la pacienți selectați imagistic, cu ocluzie de vas mare – nu la tromboliza standard."
+      }
+    ],
+    "explicatie": "Alteplaza este un activator tisular al plasminogenului: transformă plasminogenul în plasmină, care dizolvă fibrina din tromb și redeschide artera.\n\nSe administrează intravenos în primele 4,5 ore de la debutul simptomelor, numai după o imagistică cerebrală (de obicei CT fără contrast) care exclude hemoragia – clinic nu se poate deosebi sigur un AVC ischemic de unul hemoragic.\n\nContraindicații importante: hemoragie intracraniană, intervenție chirurgicală majoră sau traumatism recent, tratament anticoagulant eficient, tensiune arterială necontrolată (peste 185/110 mmHg). Complicația de temut este transformarea hemoragică a infarctului.\n\nDupă tromboliză, aspirina se amână 24 de ore. La pacienții cu ocluzie de arteră mare se face și trombectomie mecanică.",
+    "context": "Când o arteră cerebrală se închide, în centrul teritoriului afectat neuronii mor în câteva minute – acesta este miezul infarctului. În jurul lui există o zonă cu flux redus, în care neuronii nu mai funcționează, dar încă trăiesc: penumbra ischemică.\n\nPenumbra poate fi salvată dacă fluxul este restabilit la timp; altfel se transformă treptat în infarct. De aici expresia „timpul înseamnă creier” și importanța ferestrei terapeutice: cu fiecare oră care trece, rămâne mai puțin țesut de salvat, iar vasele ischemiate devin mai fragile și sângerează mai ușor după tromboliză.",
+    "retine": [
+      "Tromboliză i.v. cu alteplază: până la 4,5 ore de la debut.",
+      "Întâi CT cerebral, ca să excluzi hemoragia.",
+      "Trombectomie mecanică: ocluzie de vas mare, fereastră mai lungă la pacienți selectați.",
+      "Aspirina se amână 24 de ore după tromboliză."
+    ],
+    "glosar": [
+      {
+        "ro": "accident vascular cerebral (AVC)",
+        "en": "stroke",
+        "def": "Romanian texts use the abbreviation AVC; 'AVC ischemic' and 'AVC hemoragic'."
+      },
+      {
+        "ro": "tromboliză",
+        "en": "thrombolysis",
+        "def": "Dissolving a clot with a drug such as alteplase."
+      },
+      {
+        "ro": "debut",
+        "en": "onset",
+        "def": "The moment symptoms started."
+      },
+      {
+        "ro": "fereastră terapeutică",
+        "en": "therapeutic window",
+        "def": "Here: the time interval in which a treatment can still be given. For drugs like digoxin it means the dose range between effect and toxicity."
+      },
+      {
+        "ro": "penumbră ischemică",
+        "en": "ischaemic penumbra",
+        "def": "Under-perfused but still viable brain tissue around the infarct core."
+      },
+      {
+        "ro": "trombectomie mecanică",
+        "en": "mechanical thrombectomy",
+        "def": "Removing the clot with a catheter-based device."
+      },
+      {
+        "ro": "ocluzie",
+        "en": "occlusion",
+        "def": "Blockage of a vessel."
+      },
+      {
+        "ro": "transformare hemoragică",
+        "en": "haemorrhagic transformation",
+        "def": "Bleeding into an area of ischaemic infarction."
+      },
+      {
+        "ro": "deficit",
+        "en": "(neurological) deficit",
+        "def": "Loss of function such as weakness, speech or visual disturbance."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "836–845"
+    }
+  },
+  {
+    "id": "ex-lawrence-14-5-001",
+    "capitol": "lawrence-14",
+    "sub": "lawrence-14-5",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele afirmații despre apendicita acută sunt adevărate?",
+    "variante": [
+      {
+        "text": "Durerea începe tipic periombilical și migrează apoi în fosa iliacă dreaptă",
+        "corect": true,
+        "explicatie": "La început, distensia apendicelui stimulează fibre viscerale care intră în măduvă la nivelul T10, deci durerea este resimțită difuz, în jurul ombilicului. Când inflamația ajunge la peritoneul parietal, care are inervație somatică, durerea devine precisă și se mută în fosa iliacă dreaptă."
+      },
+      {
+        "text": "Punctul McBurney se află la unirea treimii laterale cu cele două treimi mediale ale liniei dintre spina iliacă antero-superioară dreaptă și ombilic",
+        "corect": true,
+        "explicatie": "Corespunde proiecției obișnuite a bazei apendicelui pe peretele abdominal și este locul de sensibilitate maximă în forma clasică."
+      },
+      {
+        "text": "Semnul Rovsing înseamnă durere în fosa iliacă dreaptă la palparea fosei iliace stângi",
+        "corect": true,
+        "explicatie": "Apăsarea în stânga deplasează gazele din colon și mișcă peritoneul inflamat din dreapta. Este un semn de iritație peritoneală localizată în cadranul inferior drept."
+      },
+      {
+        "text": "Absența leucocitozei exclude diagnosticul",
+        "corect": false,
+        "explicatie": "Leucocitoza este frecventă, dar nu obligatorie; la debut, la vârstnici și la imunodeprimați leucocitele pot fi normale. Cuvintele absolute – „exclude”, „întotdeauna”, „niciodată” – sunt de regulă semnul unei variante false."
+      },
+      {
+        "text": "La gravide durerea este localizată întotdeauna în fosa iliacă stângă",
+        "corect": false,
+        "explicatie": "Uterul gravid poate împinge apendicele în sus și lateral, deci durerea poate apărea mai sus, în flancul sau hipocondrul drept. Rămâne pe partea dreaptă, iar localizarea cea mai frecventă este tot cadranul inferior drept."
+      }
+    ],
+    "explicatie": "Diagnosticul de apendicită acută este în primul rând clinic. Succesiunea tipică: durere periombilicală, apoi anorexie, greață și vărsături, apoi migrarea durerii în fosa iliacă dreaptă, cu febră ușoară.\n\nLa examenul obiectiv: sensibilitate în punctul McBurney, apărare musculară, durere la decompresiune. Alte semne: Rovsing, semnul psoasului (durere la extensia coapsei drepte, sugerează apendice retrocecal) și semnul obturatorului (durere la rotația internă a coapsei flectate, sugerează apendice pelvin).\n\nImagistica ajută în cazurile neclare: ecografia la copii și gravide, CT la adulți. Tratamentul este apendicectomia, de obicei laparoscopică, cu antibiotic perioperator.\n\nFormele atipice sunt frecvente la copii mici, vârstnici și gravide, la care diagnosticul întârzie și perforația este mai frecventă.",
+    "context": "Mecanismul obișnuit este obstrucția lumenului apendicular – printr-un fecalit la adult sau prin hiperplazia țesutului limfoid la copil și tânăr.\n\nApendicele continuă să secrete mucus într-un spațiu închis: presiunea crește, bacteriile se înmulțesc, drenajul venos și limfatic este blocat, apoi și fluxul arterial. Urmează ischemia peretelui, gangrena și perforația, de obicei după 24–72 de ore de la debut.\n\nDupă perforație, infecția poate rămâne localizată (abces sau plastron apendicular, când epiploonul și ansele intestinale izolează focarul) sau se poate generaliza, cu peritonită.",
+    "retine": [
+      "Durere periombilicală care migrează în fosa iliacă dreaptă.",
+      "McBurney: treimea laterală a liniei spină iliacă antero-superioară – ombilic.",
+      "Rovsing: apeși în stânga, doare în dreapta.",
+      "Psoas = apendice retrocecal; obturator = apendice pelvin.",
+      "Leucocite normale nu exclud apendicita."
+    ],
+    "glosar": [
+      {
+        "ro": "fosa iliacă dreaptă",
+        "en": "right iliac fossa / right lower quadrant",
+        "def": "Romanian texts also say 'cadranul inferior drept'."
+      },
+      {
+        "ro": "apărare musculară",
+        "en": "guarding",
+        "def": "Involuntary tensing of the abdominal wall muscles over an inflamed area. 'Contractură musculară' = rigidity."
+      },
+      {
+        "ro": "durere la decompresiune",
+        "en": "rebound tenderness",
+        "def": "Pain when the examining hand is suddenly released; also called 'semnul Blumberg'."
+      },
+      {
+        "ro": "sensibilitate",
+        "en": "tenderness",
+        "def": "Pain on palpation."
+      },
+      {
+        "ro": "fecalit (coprolit)",
+        "en": "faecalith",
+        "def": "A hardened piece of stool that can block the appendix."
+      },
+      {
+        "ro": "plastron apendicular",
+        "en": "appendix mass / phlegmon",
+        "def": "A palpable inflammatory mass of omentum and bowel loops walling off the inflamed appendix."
+      },
+      {
+        "ro": "epiploon",
+        "en": "omentum",
+        "def": "Romanian texts use 'epiploon' or 'oment'."
+      },
+      {
+        "ro": "anse intestinale",
+        "en": "bowel loops",
+        "def": "'Ansă' = loop."
+      },
+      {
+        "ro": "hipocondru, flanc",
+        "en": "hypochondrium, flank",
+        "def": "Abdominal regions: 'hipocondrul drept' = right upper quadrant area under the ribs."
+      },
+      {
+        "ro": "coapsă",
+        "en": "thigh",
+        "def": "'Flexia coapsei' = flexion of the thigh at the hip."
+      },
+      {
+        "ro": "gravidă",
+        "en": "pregnant woman",
+        "def": "'Uter gravid' = pregnant uterus; 'sarcină' = pregnancy."
+      }
+    ],
+    "sursa": {
+      "carte": "lawrence",
+      "pagini": "211–214"
+    }
+  },
+  {
+    "id": "ex-sinopsis-13-001",
+    "capitol": "sinopsis-13",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "O gravidă la 34 de săptămâni are tensiune arterială 170/115 mmHg, proteinurie, cefalee severă și tulburări de vedere. Care medicament se administrează pentru prevenirea convulsiilor?",
+    "variante": [
+      {
+        "text": "Sulfat de magneziu",
+        "corect": true,
+        "explicatie": "Este medicamentul de elecție atât pentru prevenirea, cât și pentru tratamentul convulsiilor din eclampsie. Se dă intravenos: doză de încărcare, apoi perfuzie de întreținere, continuată de obicei 24 de ore după naștere."
+      },
+      {
+        "text": "Diazepam",
+        "corect": false,
+        "explicatie": "Benzodiazepinele opresc o convulsie, dar studiile au arătat că sunt inferioare sulfatului de magneziu în eclampsie (mai multe recurențe) și deprimă respirația mamei și a nou-născutului."
+      },
+      {
+        "text": "Fenitoină",
+        "corect": false,
+        "explicatie": "Anticonvulsivant clasic, dar inferior sulfatului de magneziu în prevenirea convulsiilor eclamptice."
+      },
+      {
+        "text": "Labetalol",
+        "corect": false,
+        "explicatie": "Este necesar la această pacientă, dar pentru alt scop: scade tensiunea arterială și previne accidentul vascular cerebral matern. Nu previne convulsiile. Capcana întrebării este confuzia dintre tratamentul hipertensiunii și profilaxia convulsiilor."
+      },
+      {
+        "text": "Nifedipină",
+        "corect": false,
+        "explicatie": "Blocant de calciu folosit ca antihipertensiv în sarcină; fără efect de prevenire a convulsiilor."
+      }
+    ],
+    "explicatie": "Pacienta are preeclampsie cu semne de severitate: hipertensiune apărută după 20 de săptămâni de sarcină, cu proteinurie, plus valori ≥ 160/110 mmHg și simptome neurologice (cefalee, tulburări de vedere). Aceste simptome anunță riscul de eclampsie, adică apariția convulsiilor.\n\nTratamentul are trei componente, fiecare cu scopul ei: sulfat de magneziu pentru profilaxia convulsiilor; antihipertensive (labetalol, hidralazină intravenos sau nifedipină oral) pentru controlul tensiunii; nașterea – singurul tratament definitiv, pentru că boala pornește de la placentă. La 34 de săptămâni, cu semne de severitate, se indică nașterea după stabilizarea mamei.\n\nAlte semne de severitate: durere epigastrică sau în hipocondrul drept, trombocitopenie, creșterea transaminazelor, creșterea creatininei, edem pulmonar. Sindromul HELLP (hemoliză, enzime hepatice crescute, trombocite scăzute) este o formă gravă a aceleiași boli.",
+    "context": "Preeclampsia pornește de la o placentație anormală: arterele spiralate ale uterului nu se transformă în vase largi, cu rezistență mică, iar placenta rămâne hipoperfuzată. Placenta eliberează factori antiangiogenici care lezează endoteliul mamei, în tot organismul.\n\nDe aici derivă toate manifestările: vasoconstricție (hipertensiune), leziune glomerulară (proteinurie), edem cerebral (cefalee, tulburări de vedere, convulsii), afectare hepatică și consum de trombocite.\n\nMagneziul trebuie monitorizat, pentru că toxicitatea apare în trepte: întâi dispar reflexele osteotendinoase (de aceea se verifică reflexul rotulian), apoi apare depresia respiratorie, apoi stopul cardiac. Magneziul se elimină renal, deci se urmărește și diureza. Antidotul este gluconatul de calciu intravenos.",
+    "retine": [
+      "Convulsii în preeclampsie/eclampsie: sulfat de magneziu.",
+      "Tensiune: labetalol, hidralazină, nifedipină.",
+      "Tratament definitiv: nașterea.",
+      "Toxicitate magneziu: reflexe abolite → depresie respiratorie → stop cardiac; antidot gluconat de calciu.",
+      "IECA și sartanii sunt contraindicați în sarcină."
+    ],
+    "glosar": [
+      {
+        "ro": "gravidă",
+        "en": "pregnant woman",
+        "def": "'Sarcină' = pregnancy; '34 de săptămâni' = 34 weeks of gestation."
+      },
+      {
+        "ro": "cefalee",
+        "en": "headache",
+        "def": "The medical term; everyday Romanian says 'durere de cap'."
+      },
+      {
+        "ro": "tulburări de vedere",
+        "en": "visual disturbances",
+        "def": "Blurred vision, flashing lights, scotomas."
+      },
+      {
+        "ro": "convulsii",
+        "en": "seizures / convulsions",
+        "def": "Eclampsia = seizures in a woman with pre-eclampsia."
+      },
+      {
+        "ro": "medicament de elecție",
+        "en": "drug of choice",
+        "def": "The preferred first-line drug."
+      },
+      {
+        "ro": "doză de încărcare",
+        "en": "loading dose",
+        "def": "'Doză de întreținere' = maintenance dose."
+      },
+      {
+        "ro": "reflexe osteotendinoase",
+        "en": "deep tendon reflexes",
+        "def": "'Reflex rotulian' = knee jerk; 'abolite' = absent."
+      },
+      {
+        "ro": "naștere",
+        "en": "delivery / birth",
+        "def": "'Nou-născut' = newborn."
+      },
+      {
+        "ro": "artere spiralate",
+        "en": "spiral arteries",
+        "def": "Uterine arteries that are normally remodelled by the trophoblast in early pregnancy."
+      },
+      {
+        "ro": "diureză",
+        "en": "urine output",
+        "def": "In Romanian 'diureză' means the amount of urine produced, not only increased urination."
+      },
+      {
+        "ro": "trombocite",
+        "en": "platelets",
+        "def": "'Trombocitopenie' = low platelet count."
+      }
+    ],
+    "sursa": {
+      "carte": "sinopsis",
+      "pagini": "295–316"
+    }
+  },
+  {
+    "id": "ex-kumar-31-001",
+    "capitol": "kumar-31",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "Un pacient de 58 de ani cu diabet zaharat tip 2 și albuminurie are o tensiune arterială de 152/94 mmHg la măsurători repetate. Care este clasa de antihipertensive de primă intenție?",
+    "variante": [
+      {
+        "text": "Inhibitor al enzimei de conversie a angiotensinei (IECA)",
+        "corect": true,
+        "explicatie": "Adevărat. IECA scad tensiunea și presiunea intraglomerulară, deci reduc albuminuria și încetinesc progresia nefropatiei diabetice. La intoleranță (tuse) se folosește un sartan."
+      },
+      {
+        "text": "Beta-blocant",
+        "corect": false,
+        "explicatie": "Fals. Beta-blocantele nu sunt prima alegere în HTA necomplicată și nu au efect protector renal specific; se folosesc când există o altă indicație (cardiopatie ischemică, insuficiență cardiacă)."
+      },
+      {
+        "text": "Alfa-blocant",
+        "corect": false,
+        "explicatie": "Fals. Alfa-blocantele (de ex. doxazosin) sunt rezervate HTA rezistente sau pacienților cu hiperplazie benignă de prostată; produc hipotensiune ortostatică."
+      },
+      {
+        "text": "Diuretic de ansă",
+        "corect": false,
+        "explicatie": "Fals. Diureticele de ansă tratează retenția hidrosalină (insuficiență cardiacă, boală renală avansată), nu sunt antihipertensive de primă linie."
+      },
+      {
+        "text": "Blocant al canalelor de calciu dihidropiridinic",
+        "corect": false,
+        "explicatie": "Fals în acest caz. Este o clasă de primă linie în HTA în general, dar în prezența albuminuriei se preferă blocarea sistemului renină-angiotensină pentru efectul antiproteinuric."
+      }
+    ],
+    "explicatie": "Capcana este că mai multe clase sunt „de primă linie” în HTA, dar comorbiditatea schimbă alegerea. Diabetul cu albuminurie cere blocarea sistemului renină-angiotensină-aldosteron, care protejează rinichiul independent de scăderea tensiunii.\n\nDupă inițiere se verifică creatinina și potasiul, pentru că IECA pot crește ambele.",
+    "retine": [
+      "Diabet + albuminurie → IECA (sau sartan).",
+      "Nu se asociază IECA cu sartan.",
+      "Control de creatinină și potasiu după inițiere."
+    ],
+    "glosar": [
+      {
+        "ro": "albuminurie",
+        "en": "albuminuria",
+        "def": "Prezența albuminei în urină; semn precoce de afectare glomerulară."
+      },
+      {
+        "ro": "presiune intraglomerulară",
+        "en": "intraglomerular pressure",
+        "def": "Presiunea din capilarele glomerulului; când e mare, lezează glomerulul în timp."
+      },
+      {
+        "ro": "sartan",
+        "en": "angiotensin receptor blocker (ARB)",
+        "def": "Blocant al receptorului AT1 al angiotensinei II, de ex. losartan."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "1133–1145"
+    }
+  },
+  {
+    "id": "ex-kumar-16-1-001",
+    "capitol": "kumar-16",
+    "sub": "kumar-16-1",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele modificări de laborator sunt tipice pentru anemia feriprivă?",
+    "variante": [
+      {
+        "text": "Feritină serică scăzută",
+        "corect": true,
+        "explicatie": "Adevărat. Feritina reflectă depozitele de fier și este cel mai util test; atenție, fiind reactant de fază acută, poate fi falsă normală în inflamație."
+      },
+      {
+        "text": "Volum eritrocitar mediu (VEM) scăzut",
+        "corect": true,
+        "explicatie": "Adevărat. Lipsa fierului limitează sinteza hemoglobinei, iar eritrocitele rezultate sunt mici (microcitoză) și palide (hipocromie)."
+      },
+      {
+        "text": "Capacitate totală de legare a fierului crescută",
+        "corect": true,
+        "explicatie": "Adevărat. Ficatul produce mai multă transferină când fierul lipsește, deci capacitatea de legare crește, iar saturația transferinei scade."
+      },
+      {
+        "text": "Sideremie crescută",
+        "corect": false,
+        "explicatie": "Fals. Fierul seric este scăzut în anemia feriprivă; o sideremie crescută cu microcitoză ar sugera mai degrabă o anemie sideroblastică."
+      },
+      {
+        "text": "Lărgime a distribuției eritrocitare (RDW) scăzută",
+        "corect": false,
+        "explicatie": "Fals. RDW este de obicei crescut (anizocitoză), ceea ce ajută la diferențierea de talasemia minoră, unde RDW este adesea normal."
+      }
+    ],
+    "explicatie": "Anemia feriprivă este o anemie microcitară hipocromă. Profilul fierului o deosebește de anemia din bolile cronice: în ambele sideremia scade, dar în anemia feriprivă feritina scade și capacitatea de legare crește, pe când în boala cronică feritina e normală sau crescută și capacitatea de legare scade.\n\nLa adult, anemia feriprivă impune căutarea sursei de sângerare, mai ales digestive.",
+    "retine": [
+      "Feritina scăzută = depozite goale.",
+      "Feriprivă: CTLF crescută; boală cronică: CTLF scăzută.",
+      "RDW crescut în feriprivă, adesea normal în talasemia minoră.",
+      "Adult cu feriprivă → caută sângerarea."
+    ],
+    "glosar": [
+      {
+        "ro": "anemie feriprivă",
+        "en": "iron deficiency anaemia",
+        "def": "Anemie prin lipsă de fier."
+      },
+      {
+        "ro": "sideremie",
+        "en": "serum iron",
+        "def": "Concentrația fierului în ser."
+      },
+      {
+        "ro": "capacitate totală de legare a fierului (CTLF)",
+        "en": "total iron-binding capacity (TIBC)",
+        "def": "Cât fier poate lega transferina din ser; crește când fierul lipsește."
+      },
+      {
+        "ro": "anizocitoză",
+        "en": "anisocytosis",
+        "def": "Eritrocite de mărimi diferite."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "327–336"
+    }
+  },
+  {
+    "id": "ex-kumar-21-1-001",
+    "capitol": "kumar-21",
+    "sub": "kumar-21-1",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele sunt caracteristice bolii Graves?",
+    "variante": [
+      {
+        "text": "Oftalmopatia (exoftalmie, retracție palpebrală, diplopie)",
+        "corect": true,
+        "explicatie": "Adevărat. Infiltrarea autoimună a țesutului retroorbitar este specifică bolii Graves; retracția palpebrală simplă poate apărea în orice tirotoxicoză."
+      },
+      {
+        "text": "Mixedemul pretibial",
+        "corect": true,
+        "explicatie": "Adevărat. Este o manifestare dermatologică rară, dar specifică bolii Graves, prin depunere de glicozaminoglicani în tegumentul gambelor."
+      },
+      {
+        "text": "Anticorpi stimulatori ai receptorului TSH (TRAb)",
+        "corect": true,
+        "explicatie": "Adevărat. Anticorpii stimulează receptorul TSH și produc hipertiroidismul; dozarea lor confirmă diagnosticul."
+      },
+      {
+        "text": "Captare scăzută a izotopului la scintigrafia tiroidiană",
+        "corect": false,
+        "explicatie": "Fals. În Graves captarea este crescută și difuză; captarea scăzută sugerează tiroidită (de ex. subacută) sau aport exogen de hormoni tiroidieni."
+      },
+      {
+        "text": "TSH seric crescut",
+        "corect": false,
+        "explicatie": "Fals. În hipertiroidismul primar TSH este supresat de excesul de T4/T3; un TSH crescut cu hormoni crescuți ar sugera un adenom hipofizar secretant de TSH, foarte rar."
+      }
+    ],
+    "explicatie": "Boala Graves este cea mai frecventă cauză de hipertiroidism. Semnele oricărei tirotoxicoze (tahicardie, scădere ponderală, tremor, intoleranță la căldură) se asociază cu semne specifice autoimunității: oftalmopatia, mixedemul pretibial și acropahia tiroidiană.\n\nTestele: TSH supresat, T4 liber crescut, TRAb pozitivi, captare difuză crescută la scintigrafie.",
+    "retine": [
+      "Specific Graves: oftalmopatie, mixedem pretibial, acropahie.",
+      "TSH supresat în hipertiroidismul primar.",
+      "Captare crescută difuză = Graves; captare scăzută = tiroidită."
+    ],
+    "glosar": [
+      {
+        "ro": "oftalmopatie",
+        "en": "ophthalmopathy",
+        "def": "Afectarea ochiului și a orbitei, aici de cauză autoimună."
+      },
+      {
+        "ro": "mixedem pretibial",
+        "en": "pretibial myxoedema",
+        "def": "Îngroșare a pielii de pe fața anterioară a gambei, specifică bolii Graves."
+      },
+      {
+        "ro": "captare",
+        "en": "uptake",
+        "def": "Cât izotop reține tiroida la scintigrafie."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "611–619"
+    }
+  },
+  {
+    "id": "ex-kumar-34-1-001",
+    "capitol": "kumar-34",
+    "sub": "kumar-34-1",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "Un student la medicină are următoarele rezultate: AgHBs negativ, anticorpi anti-HBs pozitivi, anticorpi anti-HBc totali negativi. Care este interpretarea corectă?",
+    "variante": [
+      {
+        "text": "Imunitate prin vaccinare",
+        "corect": true,
+        "explicatie": "Adevărat. Vaccinul conține doar AgHBs, deci produce numai anti-HBs; lipsa anti-HBc arată că persoana nu a venit în contact cu virusul."
+      },
+      {
+        "text": "Infecție cu VHB vindecată",
+        "corect": false,
+        "explicatie": "Fals. După infecția naturală apar și anticorpii anti-HBc, care rămân pozitivi toată viața; aici sunt negativi."
+      },
+      {
+        "text": "Hepatită cronică B",
+        "corect": false,
+        "explicatie": "Fals. Infecția cronică este definită de persistența AgHBs peste 6 luni; aici AgHBs este negativ."
+      },
+      {
+        "text": "Hepatită acută B",
+        "corect": false,
+        "explicatie": "Fals. În infecția acută AgHBs este de obicei pozitiv și apar anticorpii anti-HBc de tip IgM."
+      },
+      {
+        "text": "Fereastră imunologică",
+        "corect": false,
+        "explicatie": "Fals. În fereastră AgHBs a dispărut, dar anti-HBs nu au apărut încă; singurul marker pozitiv este anti-HBc IgM."
+      }
+    ],
+    "explicatie": "Interpretarea serologiei VHB se face pe trei markeri: AgHBs (prezența virusului), anti-HBc (contact cu virusul) și anti-HBs (imunitate). Anti-HBs izolat înseamnă vaccinare; anti-HBs plus anti-HBc înseamnă infecție vindecată.",
+    "retine": [
+      "Anti-HBs izolat = vaccinat.",
+      "Anti-HBc = a avut contact cu virusul.",
+      "AgHBs > 6 luni = infecție cronică.",
+      "Fereastra: doar anti-HBc IgM pozitiv."
+    ],
+    "glosar": [
+      {
+        "ro": "antigen de suprafață (AgHBs)",
+        "en": "hepatitis B surface antigen (HBsAg)",
+        "def": "Proteină din învelișul virusului; prezentă în ser înseamnă infecție."
+      },
+      {
+        "ro": "fereastră imunologică",
+        "en": "window period",
+        "def": "Perioada în care antigenul a dispărut și anticorpii protectori nu au apărut încă."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "1275–1284"
+    }
+  },
+  {
+    "id": "ex-kumar-36-3-001",
+    "capitol": "kumar-36",
+    "sub": "kumar-36-3",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele sunt complicații ale bolii cronice de rinichi avansate?",
+    "variante": [
+      {
+        "text": "Anemie normocitară normocromă",
+        "corect": true,
+        "explicatie": "Adevărat. Cauza principală este producția scăzută de eritropoietină de către rinichiul afectat; se tratează cu fier și agenți stimulatori ai eritropoiezei."
+      },
+      {
+        "text": "Hiperparatiroidism secundar",
+        "corect": true,
+        "explicatie": "Adevărat. Retenția de fosfat și scăderea activării vitaminei D duc la hipocalcemie, care stimulează paratiroidele."
+      },
+      {
+        "text": "Acidoză metabolică",
+        "corect": true,
+        "explicatie": "Adevărat. Rinichiul nu mai poate elimina acizii zilnici și nu mai regenerează suficient bicarbonat."
+      },
+      {
+        "text": "Hipofosfatemie",
+        "corect": false,
+        "explicatie": "Fals. Fosfatul se acumulează (hiperfosfatemie), pentru că rinichiul nu îl mai elimină; de aceea se folosesc chelatori de fosfat."
+      },
+      {
+        "text": "Alcaloză metabolică",
+        "corect": false,
+        "explicatie": "Fals. Tulburarea tipică este acidoza, nu alcaloza."
+      }
+    ],
+    "explicatie": "Pe măsură ce filtrarea glomerulară scade, rinichiul își pierde și funcțiile endocrine și metabolice: eritropoietina, activarea vitaminei D, eliminarea fosfatului, potasiului și acizilor.\n\nCapcana clasică: fosfatul crește, calciul scade, PTH crește.",
+    "retine": [
+      "BCR: Ca scăzut, P crescut, PTH crescut.",
+      "Anemia din BCR = lipsă de eritropoietină.",
+      "Acidoză, nu alcaloză."
+    ],
+    "glosar": [
+      {
+        "ro": "eritropoietină",
+        "en": "erythropoietin",
+        "def": "Hormon renal care stimulează producția de eritrocite."
+      },
+      {
+        "ro": "hiperparatiroidism secundar",
+        "en": "secondary hyperparathyroidism",
+        "def": "Secreție crescută de PTH ca răspuns la hipocalcemie."
+      },
+      {
+        "ro": "chelatori de fosfat",
+        "en": "phosphate binders",
+        "def": "Medicamente care leagă fosfatul în intestin, ca să nu fie absorbit."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "1392–1405"
+    }
+  },
+  {
+    "id": "ex-kumar-37-001",
+    "capitol": "kumar-37",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele afirmații despre profilaxia post-expunere (PEP) la HIV sunt adevărate?",
+    "variante": [
+      {
+        "text": "Se începe cât mai repede, ideal în primele ore, și nu mai târziu de 72 de ore",
+        "corect": true,
+        "explicatie": "Adevărat. Eficiența scade cu fiecare oră; după 72 de ore nu mai este recomandată."
+      },
+      {
+        "text": "Durează 28 de zile",
+        "corect": true,
+        "explicatie": "Adevărat. Schema standard se administrează patru săptămâni."
+      },
+      {
+        "text": "Se face cu un singur antiretroviral, de obicei zidovudină",
+        "corect": false,
+        "explicatie": "Fals. Monoterapia este depășită; se folosește o combinație de trei antiretrovirale."
+      },
+      {
+        "text": "Se testează HIV la persoana expusă la momentul expunerii",
+        "corect": true,
+        "explicatie": "Adevărat. Testul inițial arată dacă persoana nu era deja infectată și servește drept referință pentru testele ulterioare."
+      },
+      {
+        "text": "Se începe doar după ce se confirmă statusul HIV al sursei",
+        "corect": false,
+        "explicatie": "Fals. Nu se amână: se începe imediat și se oprește dacă sursa se dovedește negativă."
+      }
+    ],
+    "explicatie": "PEP este o urgență: se începe în primele ore după expunere, cu trei antiretrovirale, timp de 28 de zile, cu testare la început și după terminarea schemei. Nu se așteaptă rezultatul sursei.",
+    "retine": [
+      "PEP: cât mai repede, maxim 72 h.",
+      "28 de zile, trei antiretrovirale.",
+      "Nu se așteaptă statusul sursei."
+    ],
+    "glosar": [
+      {
+        "ro": "profilaxie post-expunere",
+        "en": "post-exposure prophylaxis (PEP)",
+        "def": "Tratament dat după o expunere cu risc, ca să prevină infecția."
+      },
+      {
+        "ro": "antiretroviral",
+        "en": "antiretroviral",
+        "def": "Medicament împotriva retrovirusurilor, de ex. HIV."
+      }
+    ],
+    "sursa": {
+      "carte": "kumar",
+      "pagini": "1425–1450"
+    }
+  },
+  {
+    "id": "ex-lawrence-26-2-001",
+    "capitol": "lawrence-26",
+    "sub": "lawrence-26-2",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "La un pacient cu varice ale membrului inferior propus pentru tratament intervențional, care este investigația de elecție pentru evaluarea refluxului venos?",
+    "variante": [
+      {
+        "text": "Ecografia Doppler duplex",
+        "corect": true,
+        "explicatie": "Adevărat. Este neinvazivă și arată exact unde și cât reflux există (joncțiunea safeno-femurală, safeno-poplitee, perforante) și dacă venele profunde sunt permeabile."
+      },
+      {
+        "text": "Venografia cu substanță de contrast",
+        "corect": false,
+        "explicatie": "Fals. Este invazivă și a fost înlocuită de ecografia duplex; rămâne pentru situații speciale."
+      },
+      {
+        "text": "Tomografia computerizată",
+        "corect": false,
+        "explicatie": "Fals. Nu arată refluxul și iradiază pacientul; nu are rol în evaluarea de rutină a varicelor."
+      },
+      {
+        "text": "Testul Trendelenburg",
+        "corect": false,
+        "explicatie": "Fals. Este un test clinic istoric, imprecis; nu înlocuiește investigația imagistică înainte de intervenție."
+      },
+      {
+        "text": "Pletismografia",
+        "corect": false,
+        "explicatie": "Fals. Măsoară global modificările de volum ale membrului, fără să localizeze refluxul."
+      }
+    ],
+    "explicatie": "Înainte de orice tratament intervențional al varicelor (ablație endovenoasă, chirurgie, scleroterapie), harta refluxului se face prin ecografie Doppler duplex. Ea arată și dacă sistemul venos profund este permeabil, ceea ce contează pentru decizie.",
+    "retine": [
+      "Varice: ecografia duplex înaintea oricărei intervenții.",
+      "Testele clinice (Trendelenburg) nu înlocuiesc imagistica."
+    ],
+    "glosar": [
+      {
+        "ro": "reflux venos",
+        "en": "venous reflux",
+        "def": "Curgerea sângelui înapoi, prin valve venoase incompetente."
+      },
+      {
+        "ro": "joncțiune safeno-femurală",
+        "en": "saphenofemoral junction",
+        "def": "Locul unde vena safenă mare se varsă în vena femurală."
+      }
+    ],
+    "sursa": {
+      "carte": "lawrence",
+      "pagini": "534–541"
+    }
+  },
+  {
+    "id": "ex-sinopsis-10-001",
+    "capitol": "sinopsis-10",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele sunt contraindicații ale vaccinării?",
+    "variante": [
+      {
+        "text": "Imunodeficiența severă, pentru vaccinurile vii atenuate",
+        "corect": true,
+        "explicatie": "Adevărat. La un pacient cu imunodeficiență severă, tulpina vaccinală vie poate produce boala."
+      },
+      {
+        "text": "Reacția anafilactică la o doză anterioară a aceluiași vaccin",
+        "corect": true,
+        "explicatie": "Adevărat. Este o contraindicație pentru orice vaccin."
+      },
+      {
+        "text": "O boală ușoară cu febră mică",
+        "corect": false,
+        "explicatie": "Fals. O infecție ușoară, chiar cu febră mică, nu este o contraindicație; o boală acută moderată sau severă doar amână vaccinarea."
+      },
+      {
+        "text": "Prematuritatea",
+        "corect": false,
+        "explicatie": "Fals. Prematurii se vaccinează după vârsta cronologică, nu după vârsta corectată."
+      },
+      {
+        "text": "Sarcina, pentru vaccinurile vii atenuate",
+        "corect": true,
+        "explicatie": "Adevărat. Vaccinurile vii (rujeolă-oreion-rubeolă, varicelă) nu se administrează în sarcină, din cauza riscului teoretic pentru făt."
+      }
+    ],
+    "explicatie": "Contraindicațiile reale ale vaccinării sunt puține: anafilaxia la o doză anterioară sau la o componentă a vaccinului, iar pentru vaccinurile vii imunodeficiența severă și sarcina. Multe situații considerate greșit contraindicații (febra mică, prematuritatea, tratamentul antibiotic) nu justifică amânarea.",
+    "retine": [
+      "Anafilaxia la o doză anterioară = contraindicație pentru orice vaccin.",
+      "Vaccinurile vii: nu în imunodeficiență severă și nu în sarcină.",
+      "Prematurii: după vârsta cronologică.",
+      "Febra mică nu contraindică vaccinarea."
+    ],
+    "glosar": [
+      {
+        "ro": "vaccin viu atenuat",
+        "en": "live attenuated vaccine",
+        "def": "Vaccin cu germen viu, slăbit; poate da boala la imunodeprimați."
+      },
+      {
+        "ro": "vârstă cronologică",
+        "en": "chronological age",
+        "def": "Vârsta de la naștere, fără corecție pentru prematuritate."
+      }
+    ],
+    "sursa": {
+      "carte": "sinopsis",
+      "pagini": "212–243"
+    }
+  },
+  {
+    "id": "ex-sinopsis-15-001",
+    "capitol": "sinopsis-15",
+    "tip": "CS",
+    "origine": "exemplu",
+    "enunt": "Sensibilitatea unui test diagnostic reprezintă:",
+    "variante": [
+      {
+        "text": "Proporția persoanelor bolnave care au testul pozitiv",
+        "corect": true,
+        "explicatie": "Adevărat. Sensibilitate = adevărat pozitivi / (adevărat pozitivi + fals negativi); un test sensibil ratează puțini bolnavi."
+      },
+      {
+        "text": "Proporția persoanelor sănătoase care au testul negativ",
+        "corect": false,
+        "explicatie": "Fals. Aceasta este specificitatea."
+      },
+      {
+        "text": "Proporția persoanelor cu test pozitiv care au boala",
+        "corect": false,
+        "explicatie": "Fals. Aceasta este valoarea predictivă pozitivă, care depinde de prevalență."
+      },
+      {
+        "text": "Proporția persoanelor cu test negativ care nu au boala",
+        "corect": false,
+        "explicatie": "Fals. Aceasta este valoarea predictivă negativă."
+      },
+      {
+        "text": "Proporția tuturor rezultatelor corecte din totalul testelor",
+        "corect": false,
+        "explicatie": "Fals. Aceasta este acuratețea."
+      }
+    ],
+    "explicatie": "Sensibilitatea și specificitatea se calculează pe coloanele tabelului 2 × 2 (bolnavi, respectiv sănătoși) și nu depind de prevalență. Valorile predictive se calculează pe rânduri (test pozitiv, respectiv negativ) și depind de prevalență.\n\nUn test de screening are nevoie de sensibilitate mare; un test de confirmare, de specificitate mare.",
+    "retine": [
+      "Sensibilitate: printre bolnavi. Specificitate: printre sănătoși.",
+      "Valorile predictive depind de prevalență.",
+      "Screening → sensibilitate mare; confirmare → specificitate mare."
+    ],
+    "glosar": [
+      {
+        "ro": "sensibilitate",
+        "en": "sensitivity",
+        "def": "Cât de bine detectează testul bolnavii."
+      },
+      {
+        "ro": "valoare predictivă pozitivă",
+        "en": "positive predictive value",
+        "def": "Probabilitatea ca un pacient cu test pozitiv să fie bolnav."
+      },
+      {
+        "ro": "prevalență",
+        "en": "prevalence",
+        "def": "Proporția persoanelor bolnave dintr-o populație la un moment dat."
+      }
+    ],
+    "sursa": {
+      "carte": "sinopsis",
+      "pagini": "333–338"
+    }
+  },
+  {
+    "id": "ex-lawrence-17-001",
+    "capitol": "lawrence-17",
+    "tip": "CM",
+    "origine": "exemplu",
+    "enunt": "Care dintre următoarele afirmații despre diagnosticul pancreatitei acute sunt adevărate?",
+    "variante": [
+      {
+        "text": "Durerea abdominală caracteristică este unul dintre criteriile de diagnostic",
+        "corect": true,
+        "explicatie": "Adevărat. Durerea epigastrică intensă, adesea iradiată în spate, este primul dintre cele trei criterii."
+      },
+      {
+        "text": "O lipază sau amilază serică de peste trei ori limita superioară susține diagnosticul",
+        "corect": true,
+        "explicatie": "Adevărat. Este al doilea criteriu; lipaza este mai specifică și rămâne crescută mai mult timp."
+      },
+      {
+        "text": "Diagnosticul cere două din trei criterii: durere caracteristică, enzime crescute, aspect imagistic tipic",
+        "corect": true,
+        "explicatie": "Adevărat. Imagistica este necesară doar când primele două nu sunt suficiente."
+      },
+      {
+        "text": "Nivelul amilazei serice se corelează cu severitatea bolii",
+        "corect": false,
+        "explicatie": "Fals. Valoarea enzimelor nu spune cât de severă este pancreatita; severitatea se evaluează prin scoruri și prin insuficiența de organ."
+      },
+      {
+        "text": "Tomografia computerizată este obligatorie la toți pacienții la internare",
+        "corect": false,
+        "explicatie": "Fals. CT nu este necesară la internare dacă diagnosticul este clar; este utilă în cazurile neclare sau după 72 de ore, pentru complicații."
+      }
+    ],
+    "explicatie": "Diagnosticul pancreatitei acute se pune pe două din trei criterii. Severitatea se apreciază separat, prin evoluția clinică, insuficiența de organ persistentă și scoruri, nu prin nivelul enzimelor.",
+    "retine": [
+      "Două din trei: durere, enzime > 3 × LSN, imagistică.",
+      "Enzimele nu arată severitatea.",
+      "CT: cazuri neclare sau după 72 h."
+    ],
+    "glosar": [
+      {
+        "ro": "lipază",
+        "en": "lipase",
+        "def": "Enzimă pancreatică ce digeră grăsimile; crește în pancreatita acută."
+      },
+      {
+        "ro": "insuficiență de organ",
+        "en": "organ failure",
+        "def": "Un organ (plămân, rinichi, circulație) nu își mai îndeplinește funcția."
+      }
+    ],
+    "sursa": {
+      "carte": "lawrence",
+      "pagini": "257–275"
+    }
+  }
+]

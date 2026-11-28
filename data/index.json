@@ -1,0 +1,15 @@
+{
+  "fisiere": [
+    "intrebari/exemple.json"
+  ],
+  "fise": [
+    "fise/exemple.json"
+  ],
+  "origini": {
+    "exemplu": {
+      "scurt": "Exemplu",
+      "nume": "Întrebare-exemplu scrisă pentru aplicație",
+      "nota": "neverificată cu manualul"
+    }
+  }
+}

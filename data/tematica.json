@@ -1,0 +1,156 @@
+{
+  "sesiune": "Tematica oficială Rezidențiat – domeniul Medicină (sesiunea 15 noiembrie 2026). De verificat din nou când Ministerul Sănătății publică tematica pentru 2027.",
+  "carti": [
+    {
+      "id": "kumar",
+      "scurt": "Kumar",
+      "titlu": "Kumar și Clark – Medicină clinică",
+      "editie": "Ediția a 10-a, Editura Hipocrate, 2021",
+      "capitole": [
+        { "id": "kumar-8", "nr": 8, "titlu": "Sepsisul și tratamentul infecțiilor bacteriene", "pagini": "151–168" },
+        { "id": "kumar-9", "nr": 9, "titlu": "Echilibrul hidro-electrolitic și acido-bazic", "sub": [
+          { "id": "kumar-9-1", "titlu": "Apa și electroliții", "pagini": "172–190" },
+          { "id": "kumar-9-2", "titlu": "Dezechilibrele acido-bazice", "pagini": "195–202" }
+        ]},
+        { "id": "kumar-10", "nr": 10, "titlu": "Terapie intensivă", "sub": [
+          { "id": "kumar-10-1", "titlu": "Insuficiența respiratorie", "pagini": "224–232" },
+          { "id": "kumar-10-2", "titlu": "Sindromul de detresă respiratorie acută", "pagini": "232–233" }
+        ]},
+        { "id": "kumar-16", "nr": 16, "titlu": "Hematologie", "sub": [
+          { "id": "kumar-16-1", "titlu": "Anemia. Anemia microcitară. Anemia macrocitară", "pagini": "327–336" },
+          { "id": "kumar-16-2", "titlu": "Anemia hemolitică dobândită", "pagini": "351–355" }
+        ]},
+        { "id": "kumar-18", "nr": 18, "titlu": "Reumatologie", "sub": [
+          { "id": "kumar-18-1", "titlu": "Artrita reumatoidă", "pagini": "437–447" },
+          { "id": "kumar-18-2", "titlu": "Spondilartrita", "pagini": "447–454" },
+          { "id": "kumar-18-3", "titlu": "Lupusul eritematos sistemic", "pagini": "457–459" }
+        ]},
+        { "id": "kumar-21", "nr": 21, "titlu": "Endocrinologie", "sub": [
+          { "id": "kumar-21-1", "titlu": "Hipotiroidismul. Hipertiroidismul", "pagini": "611–619" },
+          { "id": "kumar-21-2", "titlu": "Carcinomul tiroidian", "pagini": "621–622" }
+        ]},
+        { "id": "kumar-23", "nr": 23, "titlu": "Diabetul zaharat", "pagini": "699–736" },
+        { "id": "kumar-26", "nr": 26, "titlu": "Neurologie", "sub": [
+          { "id": "kumar-26-1", "titlu": "Coma și alte tulburări ale conștienței", "pagini": "832–836" },
+          { "id": "kumar-26-2", "titlu": "Accidentul vascular cerebral", "pagini": "836–845" },
+          { "id": "kumar-26-3", "titlu": "Hemoragia intracraniană", "pagini": "845–848" },
+          { "id": "kumar-26-4", "titlu": "Infecțiile sistemului nervos – Meningita. Encefalita", "pagini": "869–872" }
+        ]},
+        { "id": "kumar-28", "nr": 28, "titlu": "Pneumologie", "sub": [
+          { "id": "kumar-28-1", "titlu": "Astmul", "pagini": "949–955" },
+          { "id": "kumar-28-2", "titlu": "Bronhopneumopatia obstructivă cronică", "pagini": "955–961" },
+          { "id": "kumar-28-3", "titlu": "Pneumonia", "pagini": "963–967" },
+          { "id": "kumar-28-4", "titlu": "Tuberculoza", "pagini": "968–972" },
+          { "id": "kumar-28-5", "titlu": "Neoplaziile tractului respirator – Tumorile maligne", "pagini": "975–982" }
+        ]},
+        { "id": "kumar-29", "nr": 29, "titlu": "Boala venoasă tromboembolică", "pagini": "1001–1017" },
+        { "id": "kumar-30", "nr": 30, "titlu": "Cardiologie", "sub": [
+          { "id": "kumar-30-1", "titlu": "Resuscitarea cardiacă", "pagini": "1045–1048" },
+          { "id": "kumar-30-2", "titlu": "Aritmiile cardiace", "pagini": "1051–1069" },
+          { "id": "kumar-30-3", "titlu": "Insuficiența cardiacă", "pagini": "1069–1079" },
+          { "id": "kumar-30-4", "titlu": "Boala coronariană – Angina. Sindroamele coronariene acute", "pagini": "1079–1091" },
+          { "id": "kumar-30-5", "titlu": "Valvulopatii", "pagini": "1091–1103" },
+          { "id": "kumar-30-6", "titlu": "Endocardita infecțioasă", "pagini": "1103–1107" },
+          { "id": "kumar-30-7", "titlu": "Bolile miocardului – Miocardita. Cardiomiopatiile", "pagini": "1118–1124" },
+          { "id": "kumar-30-8", "titlu": "Bolile pericardului", "pagini": "1125–1128" }
+        ]},
+        { "id": "kumar-31", "nr": 31, "titlu": "Hipertensiunea arterială", "pagini": "1133–1145" },
+        { "id": "kumar-32", "nr": 32, "titlu": "Gastroenterologie", "sub": [
+          { "id": "kumar-32-1", "titlu": "Boala de reflux gastroesofagian", "pagini": "1162–1166" },
+          { "id": "kumar-32-2", "titlu": "Infecția cu Helicobacter pylori. Boala ulceroasă peptică. AINS", "pagini": "1172–1176" },
+          { "id": "kumar-32-3", "titlu": "Bolile inflamatorii intestinale", "pagini": "1198–1208" }
+        ]},
+        { "id": "kumar-34", "nr": 34, "titlu": "Bolile hepatice", "sub": [
+          { "id": "kumar-34-1", "titlu": "Hepatita – Hepatita virală", "pagini": "1275–1284" },
+          { "id": "kumar-34-2", "titlu": "Ciroza hepatică", "pagini": "1289–1303" }
+        ]},
+        { "id": "kumar-36", "nr": 36, "titlu": "Tulburări renale și ale tractului urinar", "sub": [
+          { "id": "kumar-36-1", "titlu": "Glomerulul și afectarea glomerulară", "pagini": "1351–1368" },
+          { "id": "kumar-36-2", "titlu": "Nefritele tubulointerstițiale (NTI)", "pagini": "1385–1387" },
+          { "id": "kumar-36-3", "titlu": "Boala cronică de rinichi", "pagini": "1392–1405" }
+        ]},
+        { "id": "kumar-37", "nr": 37, "titlu": "Infecția cu HIV și SIDA", "pagini": "1425–1450" }
+      ]
+    },
+    {
+      "id": "lawrence",
+      "scurt": "Lawrence",
+      "titlu": "Lawrence – Chirurgie generală și specialități chirurgicale",
+      "editie": "Ediția a 6-a, Editura Hipocrate, 2021",
+      "capitole": [
+        { "id": "lawrence-1", "nr": 1, "titlu": "Evaluarea și managementul perioperator al pacientului chirurgical", "pagini": "1–12" },
+        { "id": "lawrence-4", "nr": 4, "titlu": "Sângerările chirurgicale: hemostază, hipercoagulabilitate, produse sanguine", "pagini": "39–45" },
+        { "id": "lawrence-8", "nr": 8, "titlu": "Infecțiile chirurgicale", "pagini": "75–84" },
+        { "id": "lawrence-9", "nr": 9, "titlu": "Traumatologie", "pagini": "87–106" },
+        { "id": "lawrence-10", "nr": 10, "titlu": "Arsurile", "pagini": "108–123" },
+        { "id": "lawrence-11", "nr": 11, "titlu": "Herniile peretelui abdominal", "pagini": "125–138" },
+        { "id": "lawrence-12", "nr": 12, "titlu": "Esofagul", "sub": [
+          { "id": "lawrence-12-1", "titlu": "Anatomia esofagului", "pagini": "140–142" },
+          { "id": "lawrence-12-2", "titlu": "Carcinomul esofagian", "pagini": "151–156" },
+          { "id": "lawrence-12-3", "titlu": "Perforația esofagiană", "pagini": "156–157" },
+          { "id": "lawrence-12-4", "titlu": "Herniile hiatale", "pagini": "157–158" },
+          { "id": "lawrence-12-5", "titlu": "Tulburări ale motilității esofagiene", "pagini": "158–161" },
+          { "id": "lawrence-12-6", "titlu": "Leziuni esofagiene benigne", "pagini": "161–162" },
+          { "id": "lawrence-12-7", "titlu": "Ingestia de corpi străini", "pagini": "162" },
+          { "id": "lawrence-12-8", "titlu": "Ingestia substanțelor caustice", "pagini": "162–164" }
+        ]},
+        { "id": "lawrence-13", "nr": 13, "titlu": "Stomacul și duodenul", "sub": [
+          { "id": "lawrence-13-1", "titlu": "Anatomie", "pagini": "167–168" },
+          { "id": "lawrence-13-2", "titlu": "Afecțiuni gastrice maligne", "pagini": "172–174" },
+          { "id": "lawrence-13-3", "titlu": "Afecțiuni duodenale maligne", "pagini": "179–180" },
+          { "id": "lawrence-13-4", "titlu": "Complicații postgastrectomie", "pagini": "180–182" },
+          { "id": "lawrence-13-5", "titlu": "Tratamentul chirurgical al obezității", "pagini": "182–191" }
+        ]},
+        { "id": "lawrence-14", "nr": 14, "titlu": "Intestinul subțire și apendicele", "sub": [
+          { "id": "lawrence-14-1", "titlu": "Ocluzia intestinului subțire", "pagini": "193–199" },
+          { "id": "lawrence-14-2", "titlu": "Ischemia mezenterică acută", "pagini": "204–206" },
+          { "id": "lawrence-14-3", "titlu": "Tumorile intestinului subțire", "pagini": "206–209" },
+          { "id": "lawrence-14-4", "titlu": "Anomalii congenitale", "pagini": "209–211" },
+          { "id": "lawrence-14-5", "titlu": "Bolile apendicelui", "pagini": "211–214" }
+        ]},
+        { "id": "lawrence-15", "nr": 15, "titlu": "Colon, rect și anus", "sub": [
+          { "id": "lawrence-15-1", "titlu": "Anatomie", "pagini": "216–219" },
+          { "id": "lawrence-15-2", "titlu": "Afecțiuni benigne colonice", "pagini": "222–225" },
+          { "id": "lawrence-15-3", "titlu": "Ocluzia intestinului gros", "pagini": "228–229" },
+          { "id": "lawrence-15-4", "titlu": "Volvulus de colon", "pagini": "229–230" },
+          { "id": "lawrence-15-5", "titlu": "Pseudo-ocluzia acută a colonului", "pagini": "230" },
+          { "id": "lawrence-15-6", "titlu": "Polipii și cancerul colo-rectal", "pagini": "230–235" },
+          { "id": "lawrence-15-7", "titlu": "Canalul anal și rectul", "pagini": "235–239" },
+          { "id": "lawrence-15-8", "titlu": "Infecțiile cu transmitere sexuală", "pagini": "239–240" }
+        ]},
+        { "id": "lawrence-16", "nr": 16, "titlu": "Căile biliare", "pagini": "242–255" },
+        { "id": "lawrence-17", "nr": 17, "titlu": "Pancreasul", "pagini": "257–275" },
+        { "id": "lawrence-20", "nr": 20, "titlu": "Ficatul și splina", "sub": [
+          { "id": "lawrence-20-1", "titlu": "Anatomia și fiziologia ficatului", "pagini": "317" },
+          { "id": "lawrence-20-2", "titlu": "Leziunile hepatice traumatice", "pagini": "317–319" },
+          { "id": "lawrence-20-3", "titlu": "Tumorile hepatice, chisturile și abcesele hepatice", "pagini": "319–324" },
+          { "id": "lawrence-20-4", "titlu": "Anatomia și fiziologia splinei", "pagini": "333–335" },
+          { "id": "lawrence-20-5", "titlu": "Anomaliile splinei – considerații diagnostice generale", "pagini": "335–337" },
+          { "id": "lawrence-20-6", "titlu": "Afecțiunile chirurgicale ale splinei", "pagini": "337–341" },
+          { "id": "lawrence-20-7", "titlu": "Consecințe și complicații după splenectomie", "pagini": "341–342" }
+        ]},
+        { "id": "lawrence-26", "nr": 26, "titlu": "Bolile sistemului vascular", "sub": [
+          { "id": "lawrence-26-1", "titlu": "Boala arterială periferică", "pagini": "520–527" },
+          { "id": "lawrence-26-2", "titlu": "Bolile venelor", "pagini": "534–541" }
+        ]},
+        { "id": "lawrence-27", "nr": 27, "titlu": "Otorinolaringologie: bolile capului și gâtului", "pagini": "548–583" },
+        { "id": "lawrence-28", "nr": 28, "titlu": "Chirurgie ortopedică: bolile sistemului musculoscheletal", "pagini": "585–633" },
+        { "id": "lawrence-29", "nr": 29, "titlu": "Urologie: afecțiunile aparatului uro-genital", "pagini": "635–674" }
+      ]
+    },
+    {
+      "id": "sinopsis",
+      "scurt": "Sinopsis",
+      "titlu": "Sinopsis de medicină",
+      "editie": "Ediția a 5-a, Editura Hipocrate, 2021",
+      "capitole": [
+        { "id": "sinopsis-9", "nr": 9, "titlu": "Dermatologie", "pagini": "196–209" },
+        { "id": "sinopsis-10", "nr": 10, "titlu": "Pediatrie", "pagini": "212–243" },
+        { "id": "sinopsis-12", "nr": 12, "titlu": "Afecțiuni ginecologice și mamare", "pagini": "273–292" },
+        { "id": "sinopsis-13", "nr": 13, "titlu": "Obstetrică", "pagini": "295–316" },
+        { "id": "sinopsis-14", "nr": 14, "titlu": "Tulburările psihice", "pagini": "319–330" },
+        { "id": "sinopsis-15", "nr": 15, "titlu": "Epidemiologie și etică", "pagini": "333–338" }
+      ]
+    }
+  ]
+}

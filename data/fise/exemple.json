@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sulfat-de-magneziu",
+    "titlu": "Sulfat de magneziu",
+    "en": "magnesium sulfate",
+    "categorie": "medicament",
+    "origine": "exemplu",
+    "alias": ["sulfatul de magneziu", "sulfatului de magneziu"],
+    "esential": [
+      "Medicamentul de elecție pentru prevenirea și tratamentul convulsiilor din preeclampsie și eclampsie.",
+      "Nu este antihipertensiv: tensiunea se tratează separat (labetalol, hidralazină, nifedipină).",
+      "Toxicitate în trepte: reflexe osteotendinoase abolite → depresie respiratorie → stop cardiac.",
+      "Se elimină renal: se urmăresc reflexele, frecvența respiratorie și diureza.",
+      "Antidot: gluconat de calciu intravenos.",
+      "Alte utilizări: exacerbarea severă de astm (intravenos), torsada vârfurilor."
+    ],
+    "tipare": [
+      { "afirmatie": "Este prima alegere pentru profilaxia convulsiilor în preeclampsia severă.", "verdict": true },
+      { "afirmatie": "Diazepamul sau fenitoina sunt preferate sulfatului de magneziu în eclampsie.", "verdict": false, "nota": "Sunt inferioare." },
+      { "afirmatie": "Scade eficient tensiunea arterială în preeclampsie.", "verdict": false, "nota": "Confuzie frecventă între controlul tensiunii și profilaxia convulsiilor." },
+      { "afirmatie": "Dispariția reflexului rotulian este primul semn de toxicitate.", "verdict": true },
+      { "afirmatie": "Antidotul este gluconatul de calciu.", "verdict": true }
+    ],
+    "legaturi": []
+  },
+  {
+    "id": "ieca",
+    "titlu": "IECA",
+    "en": "ACE inhibitors",
+    "categorie": "medicament",
+    "origine": "exemplu",
+    "alias": ["inhibitorii enzimei de conversie a angiotensinei", "inhibitori ai enzimei de conversie"],
+    "esential": [
+      "Inhibitorii enzimei de conversie a angiotensinei: ramipril, enalapril, perindopril, lisinopril.",
+      "Reduc mortalitatea în insuficiența cardiacă cu fracție de ejecție redusă.",
+      "Efecte adverse: tuse seacă (bradikinină), hiperpotasemie, hipotensiune, creșterea creatininei, angioedem.",
+      "Contraindicați în sarcină și în stenoza bilaterală de arteră renală.",
+      "Asociați cu spironolactonă: risc crescut de hiperpotasemie."
+    ],
+    "tipare": [
+      { "afirmatie": "Reduc mortalitatea în insuficiența cardiacă cu fracție de ejecție redusă.", "verdict": true },
+      { "afirmatie": "Tusea seacă se datorează acumulării de bradikinină.", "verdict": true },
+      { "afirmatie": "Produc hipopotasemie.", "verdict": false, "nota": "Produc hiperpotasemie – inversarea hipo/hiper este o capcană clasică." },
+      { "afirmatie": "Pot fi folosiți în sarcină.", "verdict": false }
+    ],
+    "legaturi": ["spironolactona"]
+  },
+  {
+    "id": "spironolactona",
+    "titlu": "Spironolactonă",
+    "en": "spironolactone",
+    "categorie": "medicament",
+    "origine": "exemplu",
+    "alias": ["spironolactona", "spironolactonei"],
+    "esential": [
+      "Antagonist al receptorilor mineralocorticoizi (blochează aldosteronul); diuretic care economisește potasiul.",
+      "Reduce mortalitatea în insuficiența cardiacă cu fracție de ejecție redusă.",
+      "Risc principal: hiperpotasemie, mai ales cu IECA și în insuficiența renală.",
+      "Ginecomastie – efect antiandrogenic; eplerenona nu o produce."
+    ],
+    "tipare": [
+      { "afirmatie": "Reduce mortalitatea în insuficiența cardiacă.", "verdict": true },
+      { "afirmatie": "Produce hipopotasemie.", "verdict": false, "nota": "Economisește potasiul → hiperpotasemie." },
+      { "afirmatie": "Poate produce ginecomastie.", "verdict": true }
+    ],
+    "legaturi": ["ieca"]
+  },
+  {
+    "id": "cetoacidoza-diabetica",
+    "titlu": "Cetoacidoza diabetică",
+    "en": "diabetic ketoacidosis (DKA)",
+    "categorie": "boala",
+    "origine": "exemplu",
+    "alias": ["cetoacidoză diabetică", "cetoacidozei diabetice"],
+    "esential": [
+      "Triada: hiperglicemie, cetonemie, acidoză metabolică cu gaură anionică crescută.",
+      "Tipică pentru diabetul zaharat tip 1; declanșatori: infecție, omiterea insulinei, diabet nou descoperit.",
+      "Clinic: poliurie, deshidratare, vărsături, dureri abdominale, respirație Kussmaul, halenă de acetonă.",
+      "Tratament în ordine: ser fiziologic 0,9% → insulină intravenos în perfuzie continuă → potasiu după valori.",
+      "Potasemia poate fi normală sau crescută la prezentare, dar potasiul total este scăzut.",
+      "Glucoza se adaugă când glicemia scade; bicarbonatul nu se dă de rutină.",
+      "Complicații: hipopotasemie, hipoglicemie, edem cerebral."
+    ],
+    "tipare": [
+      { "afirmatie": "Prima măsură terapeutică este administrarea de lichide intravenos.", "verdict": true },
+      { "afirmatie": "Insulina se administrează subcutanat.", "verdict": false, "nota": "Intravenos, în perfuzie continuă." },
+      { "afirmatie": "Bicarbonatul de sodiu se administrează de rutină.", "verdict": false },
+      { "afirmatie": "Potasiul total al organismului este scăzut, chiar dacă potasemia este normală.", "verdict": true },
+      { "afirmatie": "Potasiul se administrează în bolus intravenos.", "verdict": false }
+    ],
+    "legaturi": []
+  },
+  {
+    "id": "alteplaza",
+    "titlu": "Alteplază",
+    "en": "alteplase (tPA)",
+    "categorie": "medicament",
+    "origine": "exemplu",
+    "alias": ["alteplaza", "alteplazei"],
+    "esential": [
+      "Activator tisular al plasminogenului: transformă plasminogenul în plasmină, care dizolvă fibrina.",
+      "AVC ischemic acut: intravenos, în primele 4,5 ore de la debut, după CT care exclude hemoragia.",
+      "Tensiunea arterială trebuie să fie sub 185/110 mmHg înainte de administrare.",
+      "Complicația principală: hemoragia intracerebrală.",
+      "Aspirina se amână 24 de ore după tromboliză."
+    ],
+    "tipare": [
+      { "afirmatie": "Se poate administra în primele 4,5 ore de la debutul AVC ischemic.", "verdict": true },
+      { "afirmatie": "Se poate administra fără imagistică cerebrală prealabilă.", "verdict": false },
+      { "afirmatie": "Fereastra standard este de 24 de ore.", "verdict": false, "nota": "24 de ore se referă la trombectomia mecanică, la pacienți selectați." }
+    ],
+    "legaturi": []
+  }
+]

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.claude/settings.local.json
+
+# Materiale protejate de drepturi de autor sau private: nu se publică
+sursa/
+lucru/
+revizuire/
